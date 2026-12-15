@@ -17,3 +17,6 @@ class Cleanup():
 
 CL = Cleanup()
 CL.delete_sql_db()
+
+# COMMAND ----------
+

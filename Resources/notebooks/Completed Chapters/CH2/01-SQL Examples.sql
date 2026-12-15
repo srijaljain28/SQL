@@ -11,6 +11,14 @@
 
 -- COMMAND ----------
 
+show catalogs
+
+-- COMMAND ----------
+
+USE CATALOG dev
+
+-- COMMAND ----------
+
 -- MAGIC %run ./utils/cleanup-sql-db
 
 -- COMMAND ----------
@@ -21,7 +29,7 @@
 -- COMMAND ----------
 
 CREATE DATABASE IF NOT EXISTS sql_db
-LOCATION "/FileStore/sql_db"
+-- LOCATION "/FileStore/sql_db"
 
 -- COMMAND ----------
 
